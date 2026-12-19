@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1c1917" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Eman Restaurant — Samarqand | Menyu va Yetkazib berish</title>
+  <meta name="description" content="Eman Restaurant — Samarqand, Spitamen shoh ko‘chasi, 203. Milliy va zamonaviy taomlar, tez yetkazib berish (300 000 so‘mdan bepul). Telefon: +998 70 050 85 55." />
+
+  <!-- Open Graph for Instagram / Telegram link previews -->
+  <meta property="og:title" content="Eman Restaurant — Samarqand" />
+  <meta property="og:description" content="Onlayn menyu va yetkazib berish. Spitamen shoh ko‘chasi, 203. 300 000 so‘mdan bepul yetkazish!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="image/hero-eman.jpg" />
+
+  <!-- Typography: Editorial serif + crisp mobile UI sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#menu" class="skip-link" data-i18n="skipToMenu">Menyuga o‘tish</a>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Eman Restaurant">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span class="brand-text">
+          <strong class="brand-name">Eman</strong>
+          <span class="brand-sub" data-i18n="brandSub">Samarqand</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Asosiy navigatsiya">
+        <a href="#menu" data-i18n="navMenu">Menyu</a>
+        <a href="#telegram-hub" data-i18n="navBot">Telegram Bot</a>
+        <a href="#location" data-i18n="navLocation">Manzil</a>
+        <a href="#reviews" data-i18n="navReviews">Sharhlar</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Tilni tanlash">
+          <button type="button" class="lang-btn is-active" data-lang="uz" aria-pressed="true">UZ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn staff-trigger"
+          id="openStaffBtn"
+          aria-label="Xodimlar paneli"
+          title="Xodimlar paneli (PIN)"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="cart-trigger"
+          id="openCartBtn"
+          aria-label="Savatni ochish"
+          aria-haspopup="dialog"
+          aria-controls="cartDrawer"
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-trigger-label" data-i18n="cartBtn">Savat</span>
+          <span class="cart-badge" id="headerCartBadge" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-media">
+        <img
+          src="image/hero-eman.jpg"
+          alt="Eman Restaurant — Samarqand dasturxoni"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span data-i18n="heroEyebrow">Samarqand • Spitamen shoh ko‘chasi, 203</span>
+        </p>
+
+        <h1 id="heroTitle" class="hero-title" data-i18n="heroTitle">
+          Eman Restaurant — yangi ta’m, chin mehmondo‘stlik
+        </h1>
+
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Samarqandning sara milliy va zamonaviy taomlari, issiq tandir somsalari va mangalda pishirilgan shashliklar. Tez yetkazib berish va qulay buyurtma.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#menu" class="btn btn-primary btn-lg">
+            <span data-i18n="heroCtaMenu">Menyuni ko‘rish</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+
+          <a
+            href="#"
+            id="heroTelegramBtn"
+            class="btn btn-glass btn-lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span data-i18n="heroCtaTg">Telegram Bot</span>
+          </a>
+        </div>
+
+        <ul class="hero-facts" aria-label="Asosiy ma'lumotlar">
+          <li class="hero-fact">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <span data-i18n="heroFactHours">Har kuni: 09:00 – 23:00</span>
+          </li>
+          <li class="hero-fact">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"></path>
+              <circle cx="7.5" cy="17.5" r="2.5"></circle>
+              <circle cx="16.5" cy="17.5" r="2.5"></circle>
+            </svg>
+            <span data-i18n="heroFactDelivery">300 000 so‘mdan bepul yetkazish</span>
+          </li>
+          <li class="hero-fact">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <a href="tel:+998700508555">+998 70 050 85 55</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ QUICK Bio-Link Actions ============ -->
+    <section class="quick-strip" aria-label="Tezkor havolalar">
+      <div class="container quick-grid">
+        <a href="#menu" class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+              <path d="M7 2v20"></path>
+              <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
+            </svg>
+          </span>
+          <span data-i18n="quickMenu">Menyu</span>
+        </a>
+        <a href="#delivery-info" class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </span>
+          <span data-i18n="quickDelivery">Yetkazib berish</span>
+        </a>
+        <a href="#location" class="quick-item">
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </span>
+          <span data-i18n="quickMap">Xarita</span>
+        </a>
+        <a
+          href="#"
+          id="quickInstagramLink"
+          class="quick-item quick-item--ig"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span class="quick-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </span>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ DEDICATED MENU SECTION ============ -->
+    <section class="section menu-section" id="menu" aria-labelledby="menuHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="menuKicker">Onlayn menyu</span>
+            <h2 id="menuHeading" class="section-title" data-i18n="menuTitle">Bugungi sara taomlar</h2>
+          </div>
+          <p class="section-meta" id="menuResultCount" aria-live="polite"></p>
+        </div>
+
+        <!-- Sticky filter + search toolbar -->
+        <div class="menu-controls" id="menuControls">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Taom toifalari"></div>
+
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="menuSearch"
+                class="search-input"
+                placeholder="Taom nomi yoki tarkibini qidiring..."
+                data-i18n-placeholder="searchPlaceholder"
+                aria-label="Taom qidirish"
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="clearSearchBtn"
+                class="search-clear"
+                aria-label="Qidiruvni tozalash"
+                hidden
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              id="availableOnlyBtn"
+              class="filter-toggle"
+              aria-pressed="false"
+            >
+              <span class="filter-dot" aria-hidden="true"></span>
+              <span data-i18n="availableOnly">Faqat mavjud</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dish Grid -->
+        <div class="dish-grid" id="dishGrid" role="list"></div>
+
+        <!-- Empty state -->
+        <div class="empty-state" id="menuEmptyState" hidden>
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <h3 data-i18n="emptyMenuTitle">Taom topilmadi</h3>
+          <p data-i18n="emptyMenuDesc">Qidiruv so‘zini o‘zgartiring yoki boshqa toifani tanlang.</p>
+          <button type="button" class="btn btn-outline" id="resetFiltersBtn" data-i18n="resetFilters">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DELIVERY POLICY BANNER ============ -->
+    <section class="section delivery-section" id="delivery-info" aria-labelledby="deliveryHeading">
+      <div class="container">
+        <div class="delivery-banner">
+          <div class="delivery-banner-copy">
+            <span class="delivery-badge" data-i18n="deliveryBadge">Yetkazib berish shartlari</span>
+            <h2 id="deliveryHeading" class="delivery-banner-title" data-i18n="deliveryTitle">
+              300 000 so‘mdan boshlab — bepul yetkazib beramiz
+            </h2>
+            <p class="delivery-banner-desc" data-i18n="deliveryDesc">
+              Samarqand shahri bo‘ylab issiq holda yetkazamiz. Buyurtma yuborilgach, operatorimiz +998 70 050 85 55 raqami orqali qo‘ng‘iroq qilib tasdiqlaydi.
+            </p>
+          </div>
+
+          <div class="delivery-tiers">
+            <div class="tier-card">
+              <span class="tier-range" data-i18n="tierLowLabel">300 000 so‘mgacha</span>
+              <strong class="tier-price" data-i18n="tierLowPrice">30 000 so‘m</strong>
+              <span class="tier-sub" data-i18n="tierLowSub">Standart yetkazib berish</span>
+            </div>
+            <div class="tier-card tier-card--free">
+              <span class="tier-range" data-i18n="tierFreeLabel">300 000 so‘m va yuqori</span>
+              <strong class="tier-price" data-i18n="tierFreePrice">0 so‘m · Bepul</strong>
+              <span class="tier-sub" data-i18n="tierFreeSub">Samarqand bo‘ylab bepul</span>
+            </div>
+          </div>
+
+          <div class="delivery-call-note">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span data-i18n="confirmNoteText">Barcha buyurtmalar qo‘lda telefon orqali tasdiqlanadi:</span>
+            <a href="tel:+998700508555" class="inline-phone">+998 70 050 85 55</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOCIAL & TELEGRAM BOT HUB ============ -->
+    <section class="section hub-section" id="telegram-hub" aria-labelledby="hubHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="hubKicker">Ijtimoiy tarmoqlar va bot</span>
+            <h2 id="hubHeading" class="section-title" data-i18n="hubTitle">Telegram Bot va Instagram</h2>
+          </div>
+        </div>
+
+        <div class="hub-layout">
+          <!-- Featured Instagram Card -->
+          <article class="instagram-card">
+            <div class="ig-card-top">
+              <span class="ig-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </span>
+              <span class="ig-handle" id="igHandleLabel">@eman_restaurant_samarkand</span>
+            </div>
+            <h3 class="ig-card-title" data-i18n="igCardTitle">Instagram sahifamizga obuna bo‘ling</h3>
+            <p class="ig-card-desc" data-i18n="igCardDesc">
+              Yangi taomlar, aksiyalar, jonli videolar va kunning maxsus takliflarini birinchilardan bo‘lib ko‘ring.
+            </p>
+            <a
+              href="#"
+              id="instagramProfileBtn"
+              class="btn btn-ig btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              <span data-i18n="igOpenBtn">Instagram’da ochish</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Telegram Bot 4-Action Hub -->
+          <div class="tg-hub-grid">
+            <a href="#" id="tgActionOrder" class="tg-card" target="_blank" rel="noopener noreferrer">
+              <span class="tg-card-icon tg-card-icon--order" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                  <path d="M3 6h18"></path>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </span>
+              <div class="tg-card-body">
+                <h3 data-i18n="tgOrderTitle">Buyurtma berish</h3>
+                <p data-i18n="tgOrderDesc">Savatni to‘g‘ridan-to‘g‘ri Telegram bot orqali rasmiylashtiring.</p>
+              </div>
+              <span class="tg-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#" id="tgActionStatus" class="tg-card" target="_blank" rel="noopener noreferrer">
+              <span class="tg-card-icon tg-card-icon--status" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div class="tg-card-body">
+                <h3 data-i18n="tgStatusTitle">Buyurtma holati</h3>
+                <p id="tgStatusDesc" data-i18n="tgStatusDesc">Oxirgi buyurtmangiz qaysi bosqichda ekanini botda tekshiring.</p>
+              </div>
+              <span class="tg-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#" id="tgActionInfo" class="tg-card" target="_blank" rel="noopener noreferrer">
+              <span class="tg-card-icon tg-card-icon--info" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 16v-4"></path>
+                  <path d="M12 8h.01"></path>
+                </svg>
+              </span>
+              <div class="tg-card-body">
+                <h3 data-i18n="tgInfoTitle">Restoran haqida</h3>
+                <p data-i18n="tgInfoDesc">Ish vaqti, manzil, stol band qilish va banket xizmatlari.</p>
+              </div>
+              <span class="tg-card-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <a href="#" id="tgActionJobs" class="tg-card" target="_blank" rel="noopener noreferrer">
+              <span class="tg-card-icon tg-card-icon--jobs" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </span>
+              <div class="tg-card-body">
+                <h3 data-i18n="tgJobsTitle">Ishga ariza / Rezyume</h3>
+                <p data-i18n="tgJobsDesc">Oshpaz, ofitsiant, barista yoki kuryer bo‘lib jamoamizga qo‘shiling.</p>
+              </div>
+              <span class="tg-card-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION & YANDEX MAPS ============ -->
+    <section class="section location-section" id="location" aria-labelledby="locationHeading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker" data-i18n="locKicker">Bizning manzil</span>
+            <h2 id="locationHeading" class="section-title" data-i18n="locTitle">Bizni oson toping</h2>
+          </div>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-card">
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="info-label" data-i18n="locAddressLabel">Manzil</span>
+                <strong class="info-value" id="addressText">Samarqand, Spitamen shoh ko‘chasi, 203</strong>
+              </div>
+              <button type="button" class="copy-chip" id="copyAddressBtn" data-i18n="copyBtn">Nusxalash</button>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <span class="info-label" data-i18n="locHoursLabel">Ish vaqti</span>
+                <strong class="info-value" data-i18n="locHoursValue">Har kuni, 09:00 – 23:00</strong>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="info-label" data-i18n="locPhoneLabel">Telefon va tasdiqlash</span>
+                <a href="tel:+998700508555" class="info-value info-link">+998 70 050 85 55</a>
+              </div>
+            </div>
+
+            <div class="map-actions">
+              <a
+                href="https://yandex.uz/maps/?pt=66.904905,39.679723&z=16&l=map"
+                id="yandexMapsLink"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span data-i18n="openYandexMaps">Yandex Maps’da ochish</span>
+              </a>
+
+              <a
+                href="https://yandex.uz/maps/?rtext=~39.679723,66.904905&rtt=auto"
+                id="yandexNavigatorLink"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+                <span data-i18n="openYandexNav">Yandex Navigator marshrut</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              id="yandexMapIframe"
+              class="map-frame"
+              title="Eman Restaurant — Yandex Xarita (Spitamen shoh ko‘chasi, 203)"
+              src="https://yandex.uz/map-widget/v1/?ll=66.904905%2C39.679723&z=16&pt=66.904905,39.679723,pm2rdl"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map-caption">
+              <span>Spitamen shoh ko‘chasi, 203 • 39.6797, 66.9049</span>
+              <a href="yandexnavi://build_route_on_map?lat_to=39.679723&lon_to=66.904905" class="map-deep-link" data-i18n="openNavApp">Navigator ilovasida</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CUSTOMER REVIEWS ============ -->
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviewsHeading">
+      <div class="container">
+        <div class="section-head reviews-head">
+          <div>
+            <span class="section-kicker" data-i18n="revKicker">Mehmonlar fikri</span>
+            <h2 id="reviewsHeading" class="section-title" data-i18n="revTitle">Biz haqimizda sharhlar</h2>
+          </div>
+
+          <div class="rating-summary">
+            <strong class="rating-score">4.9</strong>
+            <div class="rating-meta">
+              <span class="rating-stars" aria-label="5 yulduzdan 4.9">★★★★★</span>
+              <span data-i18n="revCount">180+ mehmon sharhlari asosida</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+
+        <div class="reviews-cta">
+          <a
+            href="https://yandex.uz/maps/?pt=66.904905,39.679723&z=16&l=map"
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="leaveReviewBtn">Yandex Maps’da sharh qoldirish</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">E</span>
+          <span class="brand-text">
+            <strong class="brand-name">Eman Restaurant</strong>
+            <span class="brand-sub" data-i18n="footerAddress">Samarqand, Spitamen shoh ko‘chasi, 203</span>
+          </span>
+        </div>
+        <p class="footer-hours" data-i18n="footerHours">Har kuni 09:00 – 23:00 • Tel: +998 70 050 85 55</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#menu" data-i18n="navMenu">Menyu</a>
+        <a href="#delivery-info" data-i18n="quickDelivery">Yetkazib berish</a>
+        <a href="#telegram-hub" data-i18n="navBot">Telegram Bot</a>
+        <a href="#location" data-i18n="navLocation">Manzil</a>
+        <button type="button" class="footer-staff-link" id="footerStaffBtn" data-i18n="staffPanelBtn">Xodimlar paneli (PIN)</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Eman Restaurant. <span data-i18n="allRights">Barcha huquqlar himoyalangan.</span></span>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY MOBILE CART BAR ============ -->
+  <div class="sticky-cart-bar" id="stickyCartBar" hidden>
+    <button type="button" class="sticky-cart-btn" id="stickyCartBtn">
+      <span class="sticky-cart-count" id="stickyCartCount">0</span>
+      <span class="sticky-cart-mid">
+        <strong data-i18n="openCartLabel">Savatni ko‘rish</strong>
+        <small id="stickyCartDeliveryHint"></small>
+      </span>
+      <span class="sticky-cart-total" id="stickyCartTotal">0 so‘m</span>
+    </button>
+  </div>
+
+  <!-- ============ CART & CHECKOUT DRAWER ============ -->
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside
+    class="drawer"
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cartDrawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="cartDrawerTitle" data-i18n="cartTitle">Sizning savatingiz</h2>
+        <p class="drawer-sub" id="cartDrawerCount"></p>
+      </div>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="Savatni yopish">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body" id="cartDrawerBody">
+      <!-- Empty state -->
+      <div class="cart-empty" id="cartEmptyState">
+        <span class="cart-empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </span>
+        <h3 data-i18n="cartEmptyTitle">Savatingiz hozircha bo‘sh</h3>
+        <p data-i18n="cartEmptyDesc">Menyudan yoqtirgan taomlaringizni tanlab qo‘shing.</p>
+        <button type="button" class="btn btn-primary" id="cartGoMenuBtn" data-i18n="cartGoMenu">Menyuga o‘tish</button>
+      </div>
+
+      <!-- Filled cart content -->
+      <div id="cartFilledContent" hidden>
+        <!-- Delivery vs Pickup toggle -->
+        <div class="segmented" role="group" aria-label="Qabul qilish turi">
+          <button type="button" class="seg-btn is-active" data-order-type="delivery" aria-pressed="true" data-i18n="typeDelivery">Yetkazib berish</button>
+          <button type="button" class="seg-btn" data-order-type="pickup" aria-pressed="false" data-i18n="typePickup">Olib ketish</button>
+        </div>
+
+        <!-- Threshold progress box -->
+        <div class="delivery-progress" id="deliveryProgressBox">
+          <div class="progress-text" id="deliveryProgressText"></div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="deliveryProgressFill"></div>
+          </div>
+        </div>
+
+        <!-- Cart items list -->
+        <ul class="cart-items" id="cartItemsList"></ul>
+
+        <!-- Customer checkout details -->
+        <form class="checkout-form" id="checkoutForm" novalidate>
+          <h3 class="form-title" data-i18n="checkoutFormTitle">Buyurtma ma’lumotlari</h3>
+
+          <div class="field">
+            <label for="customerName" data-i18n="labelName">Ismingiz</label>
+            <input type="text" id="customerName" autocomplete="name" placeholder="Masalan: Aziz" data-i18n-placeholder="placeholderName" />
+          </div>
+
+          <div class="field">
+            <label for="customerPhone" data-i18n="labelPhone">Telefon raqamingiz</label>
+            <input type="tel" id="customerPhone" autocomplete="tel" placeholder="+998 90 123 45 67" inputmode="tel" />
+          </div>
+
+          <div class="field" id="addressFieldWrap">
+            <label for="customerAddress" data-i18n="labelAddress">Yetkazish manzili / Mo‘ljal</label>
+            <input type="text" id="customerAddress" autocomplete="street-address" placeholder="Ko‘cha, uy, kvartira, mo‘ljal" data-i18n-placeholder="placeholderAddress" />
+          </div>
+
+          <div class="field">
+            <label for="customerNote" data-i18n="labelNote">Izoh (ixtiyoriy)</label>
+            <textarea id="customerNote" rows="2" placeholder="Achchiqroq, qoshiq-vilka qo‘shing va h.k." data-i18n-placeholder="placeholderNote"></textarea>
+          </div>
+        </form>
+
+        <!-- Manual phone confirmation note -->
+        <div class="confirm-callout">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 16v-4"></path>
+            <path d="M12 8h.01"></path>
+          </svg>
+          <p>
+            <span data-i18n="checkoutConfirmNote">Buyurtmangiz operator tomonidan qo‘ng‘iroq orqali tasdiqlanadi:</span>
+            <a href="tel:+998700508555">+998 70 050 85 55</a>
+          </p>
+        </div>
+
+        <button type="button" class="btn-text-danger" id="clearCartBtn" data-i18n="clearCartBtn">Savatni tozalash</button>
+      </div>
+    </div>
+
+    <!-- Drawer summary & actions footer -->
+    <div class="drawer-footer" id="cartDrawerFooter" hidden>
+      <dl class="summary-rows">
+        <div class="summary-row">
+          <dt data-i18n="subtotalLabel">Taomlar (oraliq jami)</dt>
+          <dd id="summarySubtotal">0 so‘m</dd>
+        </div>
+        <div class="summary-row">
+          <dt data-i18n="deliveryFeeLabel">Yetkazib berish</dt>
+          <dd id="summaryDelivery">30 000 so‘m</dd>
+        </div>
+        <div class="summary-row summary-row--total">
+          <dt data-i18n="totalLabel">Jami to‘lov</dt>
+          <dd id="summaryTotal">0 so‘m</dd>
+        </div>
+      </dl>
+
+      <div class="checkout-actions">
+        <button type="button" class="btn btn-primary btn-block btn-lg" id="sendTelegramOrderBtn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span data-i18n="sendTgBtn">Telegram Botga yuborish</span>
+        </button>
+
+        <div class="checkout-secondary-row">
+          <button type="button" class="btn btn-outline" id="copyOrderBtn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span data-i18n="copyOrderBtn">Xabarni nusxalash</span>
+          </button>
+
+          <a href="tel:+998700508555" class="btn btn-call">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span data-i18n="callNowBtn">Qo‘ng‘iroq</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ ORDER READY / TELEGRAM FALLBACK MODAL ============ -->
+  <div class="overlay overlay--top" id="orderModalOverlay" hidden></div>
+  <div
+    class="modal"
+    id="orderModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="orderModalTitle"
+    hidden
+  >
+    <div class="modal-header">
+      <div>
+        <span class="modal-kicker" id="orderModalCode">#EMAN-0000</span>
+        <h2 id="orderModalTitle" data-i18n="orderModalTitle">Buyurtma xabari tayyor</h2>
+      </div>
+      <button type="button" class="icon-btn" id="closeOrderModalBtn" aria-label="Yopish">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <p class="modal-desc" data-i18n="orderModalDesc">
+      Buyurtma matni nusxalandi. Telegram bot ochilganda xabarni joylashtirib yuboring yoki +998 70 050 85 55 raqamiga qo‘ng‘iroq qiling.
+    </p>
+
+    <pre class="order-preview" id="orderPreviewText"></pre>
+
+    <div class="modal-actions">
+      <a
+        href="#"
+        id="orderModalTgLink"
+        class="btn btn-primary btn-block"
+        target="_blank"
+        rel="noopener noreferrer"
+        data-i18n="orderModalOpenTg"
+      >Telegram botda ochish</a>
+      <button type="button" class="btn btn-outline btn-block" id="orderModalCopyBtn" data-i18n="copyOrderBtn">Xabarni nusxalash</button>
+      <a href="tel:+998700508555" class="btn btn-call btn-block">+998 70 050 85 55</a>
+    </div>
+  </div>
+
+  <!-- ============ ADMIN / STAFF AVAILABILITY DRAWER (PIN) ============ -->
+  <div class="overlay" id="staffOverlay" hidden></div>
+  <aside
+    class="drawer"
+    id="staffDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="staffDrawerTitle"
+    hidden
+  >
+    <div class="drawer-header">
+      <div>
+        <h2 id="staffDrawerTitle" data-i18n="staffTitle">Xodimlar paneli</h2>
+        <p class="drawer-sub" data-i18n="staffSub">Taomlar mavjudligini boshqarish</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeStaffBtn" aria-label="Panelni yopish">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Locked PIN Screen -->
+      <div class="pin-screen" id="staffPinView">
+        <div class="pin-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </div>
+        <h3 data-i18n="pinHeading">4 xonali PIN kodni kiriting</h3>
+        <p class="pin-hint" data-i18n="pinHint">Faqat restoran xodimlari uchun. Demo PIN: 1234</p>
+
+        <div class="pin-dots" id="pinDots" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="pin-error" id="pinError" role="alert" hidden data-i18n="pinError">Noto‘g‘ri PIN kod. Qayta urinib ko‘ring.</p>
+
+        <div class="pin-keypad" id="pinKeypad">
+          <button type="button" data-digit="1">1</button>
+          <button type="button" data-digit="2">2</button>
+          <button type="button" data-digit="3">3</button>
+          <button type="button" data-digit="4">4</button>
+          <button type="button" data-digit="5">5</button>
+          <button type="button" data-digit="6">6</button>
+          <button type="button" data-digit="7">7</button>
+          <button type="button" data-digit="8">8</button>
+          <button type="button" data-digit="9">9</button>
+          <button type="button" class="pin-key-action" data-action="clear" data-i18n="pinClear">Tozalash</button>
+          <button type="button" data-digit="0">0</button>
+          <button type="button" class="pin-key-action" data-action="back" aria-label="O‘chirish">⌫</button>
+        </div>
+      </div>
+
+      <!-- Unlocked Management Panel -->
+      <div class="staff-manage" id="staffManageView" hidden>
+        <div class="staff-stats">
+          <div class="stat-pill">
+            <strong id="staffStatTotal">0</strong>
+            <span data-i18n="statTotal">Jami</span>
+          </div>
+          <div class="stat-pill stat-pill--ok">
+            <strong id="staffStatAvail">0</strong>
+            <span data-i18n="statAvail">Mavjud</span>
+          </div>
+          <div class="stat-pill stat-pill--out">
+            <strong id="staffStatOut">0</strong>
+            <span data-i18n="statOut">Tugagan</span>
+          </div>
+        </div>
+
+        <div class="staff-toolbar">
+          <input
+            type="search"
+            id="staffSearch"
+            class="search-input"
+            placeholder="Taomni qidirish..."
+            data-i18n-placeholder="staffSearchPlaceholder"
+          />
+          <button type="button" class="btn btn-outline btn-sm" id="markAllAvailableBtn" data-i18n="markAllAvail">Hammasini yoqish</button>
+        </div>
+
+        <p class="staff-note" data-i18n="staffNote">
+          Taomni “Tugagan” holatga o‘tkazsangiz, u menyuda xiralashadi, buyurtma qilish bloklanadi va savatdan avtomatik olib tashlanadi.
+        </p>
+
+        <ul class="staff-list" id="staffDishList"></ul>
+      </div>
+    </div>
+
+    <div class="drawer-footer" id="staffDrawerFooter" hidden>
+      <button type="button" class="btn btn-outline btn-block" id="lockStaffBtn" data-i18n="lockPanelBtn">Panelni qulflash</button>
+    </div>
+  </aside>
+
+  <!-- ============ TOAST CONTAINER ============ -->
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
