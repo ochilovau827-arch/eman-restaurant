@@ -73,7 +73,7 @@ const MENU_ITEMS = [
     price: 85000,
     weight: "380 g",
     badge: { uz: "Oshpaz tanlovi", ru: "Выбор шефа" },
-    image: "image/dish-jiz.jpg",
+   image:dish-achichuk.jpg
     name: {
       uz: "Jiz (mol go‘shti)",
       ru: "Джиз из говядины",
